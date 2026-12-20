@@ -52,5 +52,5 @@
 ---
 
 ## 協作與進度追蹤
-- AI 協作規則請參見 [AGENTS.md](file:///Users/liweiweng/Documents/AntiGravity/TMD/AGENTS.md)。
+- AI 協作規則請參見 [AGENTS.md](AGENTS.md)。
 - 專案進度與踩坑紀錄同步於 Obsidian 駕駛艙：`TMD/專案工作流程.md`。

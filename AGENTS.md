@@ -4,15 +4,14 @@
 
 專案名稱：TMD
 專案用途：AntiGravity 專案
-主要工作目錄：/Users/liweiweng/Documents/AntiGravity/TMD
+主要工作目錄為此儲存庫根目錄。
 GitHub repo：https://github.com/leeonweng/TMD
 公開網頁：https://leeonweng.github.io/TMD/
 預設 branch：main
 
 ## Obsidian 對應筆記
 
-Obsidian vault：/Users/liweiweng/Documents/Obsidian Vault
-專案駕駛艙：/Users/liweiweng/Documents/Obsidian Vault/TMD/專案工作流程.md
+Obsidian 筆記使用本人指定筆記庫中的 `TMD/專案工作流程.md`。實體根目錄僅保存在本機。多個候選無法確定時請本人指定。
 
 ## 工作規則
 
